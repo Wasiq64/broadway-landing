@@ -1,0 +1,1712 @@
+{
+  "content": [
+    {
+      "id": "418b257",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 944,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#000000",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "8",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "65af16d",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "f01ecc2",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://raw.githubusercontent.com/Wasiq64/broadway-landing/main/assets/img/broadway-logo.png",
+                  "id": ""
+                },
+                "image_size": "large",
+                "align": "center",
+                "width": {
+                  "unit": "px",
+                  "size": 230,
+                  "sizes": []
+                },
+                "link_to": "none"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "15bd935",
+      "elType": "section",
+      "settings": {
+        "structure": "20",
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 944,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#000000",
+        "padding": {
+          "unit": "px",
+          "top": "8",
+          "right": "0",
+          "bottom": "40",
+          "left": "0",
+          "isLinked": false
+        },
+        "gap": "widen"
+      },
+      "elements": [
+        {
+          "id": "045ce7e",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "8c05447",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "value": "fab fa-etsy",
+                  "library": "fa-brands"
+                },
+                "position": "left",
+                "title_text": "Shop Our Etsy",
+                "description_text": "",
+                "link": {
+                  "url": "https://www.etsy.com/shop/BroadwayFineJewelry?etsrc=sdt",
+                  "is_external": "on",
+                  "nofollow": "on",
+                  "custom_attributes": ""
+                },
+                "icon_color": "#0B0906",
+                "primary_color": "#0B0906",
+                "secondary_color": "#D6AE65",
+                "icon_space": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "title_color": "#0B0906",
+                "description_color": "#0B0906",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "icon_bg_size": {
+                  "unit": "px",
+                  "size": 40,
+                  "sizes": []
+                },
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Cinzel",
+                "title_typography_font_weight": "600",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "title_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "title_typography_text_transform": "uppercase",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Cinzel",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 10.5,
+                  "sizes": []
+                },
+                "description_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "description_typography_text_transform": "uppercase",
+                "_background_background": "classic",
+                "_background_color": "#D6AE65",
+                "_border_border": "solid",
+                "_border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "_border_color": "#E7C77F",
+                "_border_radius": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "22",
+                  "bottom": "16",
+                  "left": "22",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "061f39d",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "0678ebf",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-tower-broadcast",
+                  "library": "fa-solid"
+                },
+                "position": "left",
+                "title_text": "Shop Our Livestreams",
+                "description_text": "New Inventory Releases",
+                "link": {
+                  "url": "",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "icon_color": "#0B0906",
+                "primary_color": "#0B0906",
+                "secondary_color": "#D6AE65",
+                "icon_space": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "title_color": "#0B0906",
+                "description_color": "#0B0906",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "icon_bg_size": {
+                  "unit": "px",
+                  "size": 40,
+                  "sizes": []
+                },
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Cinzel",
+                "title_typography_font_weight": "600",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "title_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "title_typography_text_transform": "uppercase",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Cinzel",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 10.5,
+                  "sizes": []
+                },
+                "description_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "description_typography_text_transform": "uppercase",
+                "_background_background": "classic",
+                "_background_color": "#D6AE65",
+                "_border_border": "solid",
+                "_border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "_border_color": "#E7C77F",
+                "_border_radius": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "22",
+                  "bottom": "16",
+                  "left": "22",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "8218d20",
+      "elType": "section",
+      "settings": {
+        "structure": "30",
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 944,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#000000",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "24",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "3ecd15f",
+          "elType": "column",
+          "settings": {
+            "_column_size": 35,
+            "_inline_size": null,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "356c813",
+              "elType": "widget",
+              "widgetType": "divider",
+              "settings": {
+                "color": "#8F713B",
+                "weight": {
+                  "unit": "px",
+                  "size": 1,
+                  "sizes": []
+                },
+                "align": "right"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "19d83ee",
+          "elType": "column",
+          "settings": {
+            "_column_size": 30,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "413991d",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Shop Our Latest",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#E2C27E",
+                "typography_typography": "custom",
+                "typography_font_family": "Cinzel",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 4,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "8fa8bdd",
+          "elType": "column",
+          "settings": {
+            "_column_size": 35,
+            "_inline_size": null,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "40fa8ae",
+              "elType": "widget",
+              "widgetType": "divider",
+              "settings": {
+                "color": "#8F713B",
+                "weight": {
+                  "unit": "px",
+                  "size": 1,
+                  "sizes": []
+                },
+                "align": "left"
+              },
+              "elements": [],
+              "isInner": false
+            },
+            {
+              "id": "17fe85e",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "View more on Etsy",
+                "align": "center",
+                "link": {
+                  "url": "https://www.etsy.com/shop/BroadwayFineJewelry?etsrc=sdt",
+                  "is_external": "on",
+                  "nofollow": "on",
+                  "custom_attributes": ""
+                },
+                "selected_icon": {
+                  "value": "fas fa-chevron-right",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "button_type": "info",
+                "background_color": "transparent",
+                "border_border": "none",
+                "text_color": "#D6AE65",
+                "hover_color": "#E7C77F",
+                "typography_typography": "custom",
+                "typography_font_family": "Cinzel",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f051b39",
+      "elType": "section",
+      "settings": {
+        "structure": "40",
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 944,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#000000",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "48",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "0362a1d",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "9fb785a",
+              "elType": "widget",
+              "widgetType": "image-box",
+              "settings": {
+                "image": {
+                  "url": "",
+                  "id": ""
+                },
+                "title_text": "14K Yellow Gold Diamond Heart Pendant",
+                "description_text": "$495.00",
+                "position": "top",
+                "title_color": "#E2C27E",
+                "description_color": "#D0C6B2",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Cormorant Garamond",
+                "title_typography_font_weight": "600",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 15.5,
+                  "sizes": []
+                },
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Cormorant Garamond",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "_background_background": "classic",
+                "_background_color": "#080808",
+                "_border_border": "solid",
+                "_border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "_border_color": "#D6AE65",
+                "_border_radius": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false
+            },
+            {
+              "id": "1ad1aa6",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Shop on Etsy",
+                "align": "left",
+                "link": {
+                  "url": "https://www.etsy.com/shop/BroadwayFineJewelry?etsrc=sdt",
+                  "is_external": "on",
+                  "nofollow": "on",
+                  "custom_attributes": ""
+                },
+                "selected_icon": {
+                  "value": "fas fa-chevron-right",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "button_type": "info",
+                "background_color": "transparent",
+                "border_border": "none",
+                "text_color": "#D6AE65",
+                "hover_color": "#E7C77F",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garamond",
+                "typography_font_weight": "700",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "a552f6b",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "cbc8e0d",
+              "elType": "widget",
+              "widgetType": "image-box",
+              "settings": {
+                "image": {
+                  "url": "",
+                  "id": ""
+                },
+                "title_text": "14K Two-Tone Gold Emerald & Diamond Ring",
+                "description_text": "$895.00",
+                "position": "top",
+                "title_color": "#E2C27E",
+                "description_color": "#D0C6B2",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Cormorant Garamond",
+                "title_typography_font_weight": "600",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 15.5,
+                  "sizes": []
+                },
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Cormorant Garamond",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "_background_background": "classic",
+                "_background_color": "#080808",
+                "_border_border": "solid",
+                "_border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "_border_color": "#D6AE65",
+                "_border_radius": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false
+            },
+            {
+              "id": "88d76d4",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Shop on Etsy",
+                "align": "left",
+                "link": {
+                  "url": "https://www.etsy.com/shop/BroadwayFineJewelry?etsrc=sdt",
+                  "is_external": "on",
+                  "nofollow": "on",
+                  "custom_attributes": ""
+                },
+                "selected_icon": {
+                  "value": "fas fa-chevron-right",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "button_type": "info",
+                "background_color": "transparent",
+                "border_border": "none",
+                "text_color": "#D6AE65",
+                "hover_color": "#E7C77F",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garamond",
+                "typography_font_weight": "700",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "fc87053",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "2f9db05",
+              "elType": "widget",
+              "widgetType": "image-box",
+              "settings": {
+                "image": {
+                  "url": "",
+                  "id": ""
+                },
+                "title_text": "14K Yellow Gold Rope Bracelet",
+                "description_text": "$1,250.00",
+                "position": "top",
+                "title_color": "#E2C27E",
+                "description_color": "#D0C6B2",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Cormorant Garamond",
+                "title_typography_font_weight": "600",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 15.5,
+                  "sizes": []
+                },
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Cormorant Garamond",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "_background_background": "classic",
+                "_background_color": "#080808",
+                "_border_border": "solid",
+                "_border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "_border_color": "#D6AE65",
+                "_border_radius": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false
+            },
+            {
+              "id": "3701294",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Shop on Etsy",
+                "align": "left",
+                "link": {
+                  "url": "https://www.etsy.com/shop/BroadwayFineJewelry?etsrc=sdt",
+                  "is_external": "on",
+                  "nofollow": "on",
+                  "custom_attributes": ""
+                },
+                "selected_icon": {
+                  "value": "fas fa-chevron-right",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "button_type": "info",
+                "background_color": "transparent",
+                "border_border": "none",
+                "text_color": "#D6AE65",
+                "hover_color": "#E7C77F",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garamond",
+                "typography_font_weight": "700",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "f16c0e2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "892ac8c",
+              "elType": "widget",
+              "widgetType": "image-box",
+              "settings": {
+                "image": {
+                  "url": "",
+                  "id": ""
+                },
+                "title_text": "14K Two-Tone Gold Guadalupe Pendant",
+                "description_text": "$299.00",
+                "position": "top",
+                "title_color": "#E2C27E",
+                "description_color": "#D0C6B2",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Cormorant Garamond",
+                "title_typography_font_weight": "600",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 15.5,
+                  "sizes": []
+                },
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Cormorant Garamond",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "_background_background": "classic",
+                "_background_color": "#080808",
+                "_border_border": "solid",
+                "_border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "_border_color": "#D6AE65",
+                "_border_radius": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false
+            },
+            {
+              "id": "a5cc45f",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Shop on Etsy",
+                "align": "left",
+                "link": {
+                  "url": "https://www.etsy.com/shop/BroadwayFineJewelry?etsrc=sdt",
+                  "is_external": "on",
+                  "nofollow": "on",
+                  "custom_attributes": ""
+                },
+                "selected_icon": {
+                  "value": "fas fa-chevron-right",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "button_type": "info",
+                "background_color": "transparent",
+                "border_border": "none",
+                "text_color": "#D6AE65",
+                "hover_color": "#E7C77F",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Cormorant Garamond",
+                "typography_font_weight": "700",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "e37092b",
+      "elType": "section",
+      "settings": {
+        "structure": "30",
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 944,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#000000",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "24",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "8f5a741",
+          "elType": "column",
+          "settings": {
+            "_column_size": 35,
+            "_inline_size": null,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "aadf0f1",
+              "elType": "widget",
+              "widgetType": "divider",
+              "settings": {
+                "color": "#8F713B",
+                "weight": {
+                  "unit": "px",
+                  "size": 1,
+                  "sizes": []
+                },
+                "align": "right"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "e3ea949",
+          "elType": "column",
+          "settings": {
+            "_column_size": 30,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "26220ef",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Latest from TikTok",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#E2C27E",
+                "typography_typography": "custom",
+                "typography_font_family": "Cinzel",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 4,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "0eb95ba",
+          "elType": "column",
+          "settings": {
+            "_column_size": 35,
+            "_inline_size": null,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "1f497ac",
+              "elType": "widget",
+              "widgetType": "divider",
+              "settings": {
+                "color": "#8F713B",
+                "weight": {
+                  "unit": "px",
+                  "size": 1,
+                  "sizes": []
+                },
+                "align": "left"
+              },
+              "elements": [],
+              "isInner": false
+            },
+            {
+              "id": "f8b4b5d",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Follow on TikTok",
+                "align": "center",
+                "link": {
+                  "url": "https://www.tiktok.com/@broadwayfinejewelry",
+                  "is_external": "on",
+                  "nofollow": "on",
+                  "custom_attributes": ""
+                },
+                "selected_icon": {
+                  "value": "fas fa-chevron-right",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "button_type": "info",
+                "background_color": "transparent",
+                "border_border": "none",
+                "text_color": "#D6AE65",
+                "hover_color": "#E7C77F",
+                "typography_typography": "custom",
+                "typography_font_family": "Cinzel",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 11,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "f79c2b2",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 944,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#000000",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "48",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "e7127cc",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "content_position": "middle",
+            "align": "center"
+          },
+          "elements": [
+            {
+              "id": "5022ea8",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/@broadwayfinejewelry\" data-unique-id=\"broadwayfinejewelry\" data-embed-from=\"embed_page\" data-embed-type=\"creator\" style=\"max-width:780px; min-width:288px; margin:0 auto;\">\n  <section><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.tiktok.com/@broadwayfinejewelry?refer=creator_embed\">@broadwayfinejewelry</a></section>\n</blockquote>\n<script async src=\"https://www.tiktok.com/embed.js\"></script>"
+              },
+              "elements": [],
+              "isInner": false
+            },
+            {
+              "id": "5ed0836",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Follow @broadwayfinejewelry",
+                "align": "center",
+                "link": {
+                  "url": "https://www.tiktok.com/@broadwayfinejewelry",
+                  "is_external": "on",
+                  "nofollow": "on",
+                  "custom_attributes": ""
+                },
+                "selected_icon": {
+                  "value": "fas fa-chevron-right",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "button_type": "info",
+                "background_color": "transparent",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1.5",
+                  "right": "1.5",
+                  "bottom": "1.5",
+                  "left": "1.5",
+                  "isLinked": true
+                },
+                "border_color": "#D6AE65",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "text_color": "#D6AE65",
+                "hover_color": "#0B0906",
+                "button_background_hover_color": "#D6AE65",
+                "text_padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "26",
+                  "bottom": "12",
+                  "left": "26",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Cinzel",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "a05e6b6",
+      "elType": "section",
+      "settings": {
+        "structure": "30",
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 944,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#000000",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "24",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "968b4f5",
+          "elType": "column",
+          "settings": {
+            "_column_size": 35,
+            "_inline_size": null,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "b63e77b",
+              "elType": "widget",
+              "widgetType": "divider",
+              "settings": {
+                "color": "#8F713B",
+                "weight": {
+                  "unit": "px",
+                  "size": 1,
+                  "sizes": []
+                },
+                "align": "right"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "8d3037a",
+          "elType": "column",
+          "settings": {
+            "_column_size": 30,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "143a12c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Follow Us",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#E2C27E",
+                "typography_typography": "custom",
+                "typography_font_family": "Cinzel",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 4,
+                  "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "66f6812",
+          "elType": "column",
+          "settings": {
+            "_column_size": 35,
+            "_inline_size": null,
+            "content_position": "middle"
+          },
+          "elements": [
+            {
+              "id": "d10f0b6",
+              "elType": "widget",
+              "widgetType": "divider",
+              "settings": {
+                "color": "#8F713B",
+                "weight": {
+                  "unit": "px",
+                  "size": 1,
+                  "sizes": []
+                },
+                "align": "left"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "0dff24c",
+      "elType": "section",
+      "settings": {
+        "structure": "50",
+        "layout": "boxed",
+        "content_width": {
+          "unit": "px",
+          "size": 944,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#000000",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "72",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "1f40223",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "a278f34",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "value": "fab fa-instagram",
+                  "library": "fa-brands"
+                },
+                "position": "top",
+                "title_text": "Instagram",
+                "link": {
+                  "url": "",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "icon_color": "#D6AE65",
+                "view": "stacked",
+                "shape": "circle",
+                "primary_color": "#D6AE65",
+                "secondary_color": "transparent",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "icon_bg_size": {
+                  "unit": "px",
+                  "size": 54,
+                  "sizes": []
+                },
+                "icon_space": {
+                  "unit": "px",
+                  "size": 10,
+                  "sizes": []
+                },
+                "title_color": "#D6AE65",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Cinzel",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 11.5,
+                  "sizes": []
+                },
+                "title_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "title_typography_text_transform": "uppercase"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "f09e1d8",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "66fef85",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "value": "fab fa-tiktok",
+                  "library": "fa-brands"
+                },
+                "position": "top",
+                "title_text": "TikTok",
+                "link": {
+                  "url": "https://www.tiktok.com/@broadwayfinejewelry",
+                  "is_external": "on",
+                  "nofollow": "on",
+                  "custom_attributes": ""
+                },
+                "icon_color": "#D6AE65",
+                "view": "stacked",
+                "shape": "circle",
+                "primary_color": "#D6AE65",
+                "secondary_color": "transparent",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "icon_bg_size": {
+                  "unit": "px",
+                  "size": 54,
+                  "sizes": []
+                },
+                "icon_space": {
+                  "unit": "px",
+                  "size": 10,
+                  "sizes": []
+                },
+                "title_color": "#D6AE65",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Cinzel",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 11.5,
+                  "sizes": []
+                },
+                "title_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "title_typography_text_transform": "uppercase"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "1adeafc",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "158dd3a",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "value": "fab fa-facebook-f",
+                  "library": "fa-brands"
+                },
+                "position": "top",
+                "title_text": "Facebook",
+                "link": {
+                  "url": "",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "icon_color": "#D6AE65",
+                "view": "stacked",
+                "shape": "circle",
+                "primary_color": "#D6AE65",
+                "secondary_color": "transparent",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "icon_bg_size": {
+                  "unit": "px",
+                  "size": 54,
+                  "sizes": []
+                },
+                "icon_space": {
+                  "unit": "px",
+                  "size": 10,
+                  "sizes": []
+                },
+                "title_color": "#D6AE65",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Cinzel",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 11.5,
+                  "sizes": []
+                },
+                "title_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "title_typography_text_transform": "uppercase"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "d5cfc75",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "8407639",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-bag-shopping",
+                  "library": "fa-solid"
+                },
+                "position": "top",
+                "title_text": "Whatnot",
+                "link": {
+                  "url": "",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "icon_color": "#D6AE65",
+                "view": "stacked",
+                "shape": "circle",
+                "primary_color": "#D6AE65",
+                "secondary_color": "transparent",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "icon_bg_size": {
+                  "unit": "px",
+                  "size": 54,
+                  "sizes": []
+                },
+                "icon_space": {
+                  "unit": "px",
+                  "size": 10,
+                  "sizes": []
+                },
+                "title_color": "#D6AE65",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Cinzel",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 11.5,
+                  "sizes": []
+                },
+                "title_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "title_typography_text_transform": "uppercase"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "af7b055",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "ebf0466",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "value": "fas fa-tag",
+                  "library": "fa-solid"
+                },
+                "position": "top",
+                "title_text": "Poshmark",
+                "link": {
+                  "url": "",
+                  "is_external": "",
+                  "nofollow": "",
+                  "custom_attributes": ""
+                },
+                "icon_color": "#D6AE65",
+                "view": "stacked",
+                "shape": "circle",
+                "primary_color": "#D6AE65",
+                "secondary_color": "transparent",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 22,
+                  "sizes": []
+                },
+                "icon_bg_size": {
+                  "unit": "px",
+                  "size": 54,
+                  "sizes": []
+                },
+                "icon_space": {
+                  "unit": "px",
+                  "size": 10,
+                  "sizes": []
+                },
+                "title_color": "#D6AE65",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Cinzel",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 11.5,
+                  "sizes": []
+                },
+                "title_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.5,
+                  "sizes": []
+                },
+                "title_typography_text_transform": "uppercase"
+              },
+              "elements": [],
+              "isInner": false
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": {
+    "background_background": "classic",
+    "background_color": "#000000"
+  },
+  "version": "0.4",
+  "title": "Broadway Fine Jewelry — Landing Page",
+  "type": "page"
+}

@@ -16,7 +16,8 @@
  * STATUS (see README.md for the full checklist):
  *  ✅ TikTok profile URL + creator embed (supplied by client)
  *  ✅ Logo (supplied by client)
- *  ⛔ Etsy store URL, livestream URL, product URLs/images,
+ *  ✅ Etsy store URL (supplied by client)
+ *  ⛔ Livestream URL, product URLs/images,
  *     Instagram, Facebook, Whatnot, Poshmark URLs — MISSING
  */
 window.BFJ_CONFIG = {
@@ -32,7 +33,7 @@ window.BFJ_CONFIG = {
   },
 
   links: {
-    etsyStore: null,   // ⛔ MISSING — e.g. "https://www.etsy.com/shop/<ShopName>"
+    etsyStore: "https://www.etsy.com/shop/BroadwayFineJewelry?etsrc=sdt", // ✅ supplied by client
     livestream: null   // ⛔ MISSING — client's livestream shopping destination
   },
 

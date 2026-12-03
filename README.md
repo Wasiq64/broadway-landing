@@ -31,7 +31,7 @@ Nothing below was invented. Each item renders as a visible but non-clickable
 
 | Item | Config key | Status |
 |---|---|---|
-| Etsy store URL | `links.etsyStore` | ⛔ missing (also used for "View more on Etsy" and as each product's fallback link) |
+| Etsy store URL | `links.etsyStore` | ✅ supplied (also used for "View more on Etsy" and as each product's fallback link) |
 | Livestream shopping URL | `links.livestream` | ⛔ missing |
 | 4 product photos | `products[i].image` | ⛔ missing — gold "Photo coming soon" frame shown |
 | 4 Etsy listing URLs | `products[i].url` | ⛔ missing |

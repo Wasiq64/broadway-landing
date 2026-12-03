@@ -1,0 +1,169 @@
+<!-- ============================================================
+     Broadway Fine Jewelry — 4. Latest from TikTok
+     Paste this whole block into one WordPress Custom HTML /
+     Elementor "HTML" widget. Self-contained: includes its own CSS.
+     ============================================================ -->
+<div class="bfj">
+  <div class="bfj-container">
+    <section class="bfj-section bfj-tiktok" aria-labelledby="bfj-tiktok-title">
+      <div class="bfj-head">
+        <span class="bfj-head__line bfj-head__line--lead" aria-hidden="true"></span>
+        <h2 class="bfj-title" id="bfj-tiktok-title">Latest from TikTok</h2>
+        <div class="bfj-head__right">
+          <span class="bfj-head__line" aria-hidden="true"></span>
+          <a class="bfj-textlink" href="https://www.tiktok.com/@broadwayfinejewelry" target="_blank" rel="noopener noreferrer" aria-label="Follow on TikTok (opens in a new tab)">Follow on TikTok<svg viewBox="0 0 8 12" aria-hidden="true" focusable="false"><path d="M1.5 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+      <div class="bfj-tiktok__frame" id="bfj-tiktok-frame">
+        <div class="bfj-tiktok__embeds">
+          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@broadwayfinejewelry" data-unique-id="broadwayfinejewelry" data-embed-from="embed_page" data-embed-type="creator" style="max-width:780px; min-width:288px;">
+            <section><a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@broadwayfinejewelry?refer=creator_embed">@broadwayfinejewelry</a></section>
+          </blockquote>
+        </div>
+        <div class="bfj-tiktok__fallback" role="status">
+          <p>Our TikTok feed couldn’t load here.</p>
+          <a class="bfj-btn-outline" href="https://www.tiktok.com/@broadwayfinejewelry" target="_blank" rel="noopener noreferrer">Watch on TikTok<svg viewBox="0 0 8 12" aria-hidden="true" focusable="false"><path d="M1.5 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+      <div class="bfj-follow">
+        <a class="bfj-btn-outline" href="https://www.tiktok.com/@broadwayfinejewelry" target="_blank" rel="noopener noreferrer" aria-label="Follow @broadwayfinejewelry on TikTok (opens in a new tab)">Follow @broadwayfinejewelry<svg viewBox="0 0 8 12" aria-hidden="true" focusable="false"><path d="M1.5 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </section>
+    <script>
+    (function () {
+      var SRC = "https://www.tiktok.com/embed.js";
+      var frame = document.getElementById("bfj-tiktok-frame");
+      if (!frame) return;
+      function showFallback() {
+        if (!frame.querySelector(".bfj-tiktok__embeds iframe")) frame.parentElement.classList.add("is-fallback");
+        frame.classList.add("is-fallback");
+      }
+      var existing = document.querySelector('script[src="' + SRC + '"]');
+      if (!existing) {
+        var s = document.createElement("script");
+        s.src = SRC; s.async = true; s.onerror = showFallback;
+        document.body.appendChild(s);
+      }
+      window.setTimeout(showFallback, 12000);
+    })();
+    </script>
+  </div>
+</div>
+<style>
+.bfj {
+  --bfj-bg: #000000;
+  --bfj-gold: #D6AE65;
+  --bfj-gold-light: #E7C77F;
+  --bfj-gold-dark: #8F713B;
+  --bfj-text: #E2C27E;
+  --bfj-text-2: #D0C6B2;
+  --bfj-card: #080808;
+  --bfj-ink: #0B0906;
+  --bfj-display: "Cinzel", "Trajan Pro", "Times New Roman", serif;
+  --bfj-serif: "Cormorant Garamond", "EB Garamond", Garamond, "Times New Roman", serif;
+  --bfj-max: 880px;
+  --bfj-gutter: clamp(16px, 4vw, 32px);
+  --bfj-section-gap: clamp(36px, 5vw, 48px);
+  --bfj-ease: cubic-bezier(.2, .7, .2, 1);
+  background: var(--bfj-bg);
+  color: var(--bfj-text-2);
+  font-family: var(--bfj-serif);
+  font-size: 17px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+:where(.bfj) *, :where(.bfj) *::before, :where(.bfj) *::after { box-sizing: border-box; }
+:where(.bfj) img, :where(.bfj) svg { display: block; max-width: 100%; }
+:where(.bfj) a { color: inherit; text-decoration: none; }
+.bfj-container {
+  width: 100%;
+  max-width: calc(var(--bfj-max) + var(--bfj-gutter) * 2);
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 48px) var(--bfj-gutter);
+}
+.bfj-sr-only {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap; border: 0;
+}
+.bfj :focus-visible { outline: 2px solid var(--bfj-gold-light); outline-offset: 3px; }
+.bfj .is-pending { cursor: not-allowed; }
+.bfj .is-pending:hover { transform: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .bfj *, .bfj *::before, .bfj *::after { transition: none !important; animation: none !important; }
+}
+.bfj-section { margin-bottom: var(--bfj-section-gap); }
+.bfj-section:last-child { margin-bottom: 0; }
+.bfj-head {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: clamp(12px, 2.4vw, 22px);
+  margin-bottom: clamp(18px, 2.6vw, 24px);
+}
+.bfj-head__line { height: 1px; background: var(--bfj-gold-dark); min-width: 24px; }
+.bfj-head__line--lead { margin-left: clamp(0px, 7vw, 70px); }
+.bfj-head__right { display: flex; align-items: center; gap: clamp(12px, 2vw, 18px); }
+.bfj-head__right .bfj-head__line { flex: 1 1 auto; }
+.bfj-head__right--nolink .bfj-head__line { margin-right: clamp(0px, 7vw, 70px); }
+.bfj-title {
+  margin: 0;
+  font-family: var(--bfj-display);
+  font-weight: 400;
+  font-size: clamp(18px, 2.4vw, 22px);
+  letter-spacing: .32em;
+  padding-left: .32em;
+  text-transform: uppercase;
+  color: var(--bfj-text);
+  white-space: nowrap;
+  line-height: 1.2;
+}
+.bfj-textlink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: 0 0 auto;
+  font-family: var(--bfj-display);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--bfj-gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  white-space: nowrap;
+  min-height: 24px;
+  transition: color .2s var(--bfj-ease);
+}
+a.bfj-textlink:hover { color: var(--bfj-gold-light); }
+.bfj-textlink svg { width: 8px; height: 8px; }
+.bfj-textlink.is-pending { opacity: .6; }
+@media (max-width: 640px) {
+  .bfj-head { grid-template-columns: 1fr auto 1fr; row-gap: 10px; }
+  .bfj-head__line--lead { margin-left: 0; }
+  .bfj-head__right { display: contents; }
+  .bfj-head__right .bfj-textlink { grid-column: 1 / -1; justify-self: center; order: 3; }
+  .bfj-head__right--nolink .bfj-head__line { margin-right: 0; }
+  .bfj-title { letter-spacing: .22em; padding-left: .22em; font-size: 17px; }
+}
+@media (max-width: 400px) {
+  .bfj-title { letter-spacing: .16em; padding-left: .16em; font-size: 15.5px; }
+}
+.bfj-tiktok__frame { max-width: 780px; margin: 0 auto; border: 1px solid var(--bfj-gold-dark); border-radius: 6px; background: var(--bfj-card); padding: clamp(8px, 2vw, 16px); overflow: hidden; }
+.bfj-tiktok__frame .tiktok-embed { margin: 0 auto !important; max-width: 100% !important; border: 0; }
+.bfj-tiktok__frame iframe { max-width: 100% !important; }
+.bfj-tiktok__frame .tiktok-embed section { display: flex; justify-content: center; padding: 36px 12px; font-family: var(--bfj-display); letter-spacing: .14em; color: var(--bfj-gold); }
+.bfj-tiktok__frame .tiktok-embed section a { text-decoration: underline; text-underline-offset: 4px; }
+.bfj-tiktok__fallback { display: none; text-align: center; padding: 28px 16px; color: var(--bfj-text-2); }
+.bfj-tiktok__fallback p { margin: 0 0 12px; }
+.bfj-tiktok.is-fallback .bfj-tiktok__fallback, #bfj-tiktok-frame.is-fallback .bfj-tiktok__fallback { display: block; }
+.bfj-tiktok.is-fallback .bfj-tiktok__embeds, #bfj-tiktok-frame.is-fallback .bfj-tiktok__embeds { display: none; }
+.bfj-follow { display: flex; justify-content: center; margin-top: clamp(18px, 3vw, 24px); }
+.bfj-btn-outline { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 10px clamp(18px, 4vw, 30px); border: 1.5px solid var(--bfj-gold); border-radius: 2px; font-family: var(--bfj-display); font-size: clamp(11px, 1.4vw, 12.5px); letter-spacing: .16em; text-transform: uppercase; color: var(--bfj-gold); text-align: center; transition: background-color .25s var(--bfj-ease), color .25s var(--bfj-ease); }
+.bfj-btn-outline svg { width: 9px; height: 9px; flex: 0 0 auto; }
+a.bfj-btn-outline:hover { background: var(--bfj-gold); color: var(--bfj-ink); }
+@media (max-width: 400px) { .bfj-tiktok__frame { padding: 0; border-radius: 4px; } }
+</style>
