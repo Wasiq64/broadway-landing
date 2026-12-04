@@ -499,7 +499,7 @@
               "widgetType": "image-box",
               "settings": {
                 "image": {
-                  "url": "",
+                  "url": "https://raw.githubusercontent.com/Wasiq64/broadway-landing/main/assets/img/products/heart-pendant.png",
                   "id": ""
                 },
                 "title_text": "14K Yellow Gold Diamond Heart Pendant",
@@ -614,7 +614,7 @@
               "widgetType": "image-box",
               "settings": {
                 "image": {
-                  "url": "",
+                  "url": "https://raw.githubusercontent.com/Wasiq64/broadway-landing/main/assets/img/products/emerald-diamond-ring.png",
                   "id": ""
                 },
                 "title_text": "14K Two-Tone Gold Emerald & Diamond Ring",
@@ -729,7 +729,7 @@
               "widgetType": "image-box",
               "settings": {
                 "image": {
-                  "url": "",
+                  "url": "https://raw.githubusercontent.com/Wasiq64/broadway-landing/main/assets/img/products/rope-bracelet.png",
                   "id": ""
                 },
                 "title_text": "14K Yellow Gold Rope Bracelet",
@@ -844,7 +844,7 @@
               "widgetType": "image-box",
               "settings": {
                 "image": {
-                  "url": "",
+                  "url": "https://raw.githubusercontent.com/Wasiq64/broadway-landing/main/assets/img/products/guadalupe-pendant.png",
                   "id": ""
                 },
                 "title_text": "14K Two-Tone Gold Guadalupe Pendant",
@@ -1707,6 +1707,6 @@
     "background_color": "#000000"
   },
   "version": "0.4",
-  "title": "Broadway Fine Jewelry — Landing Page",
+  "title": "Broadway Fine Jewelry \u2014 Landing Page",
   "type": "page"
 }

@@ -11,7 +11,8 @@ broadway-landing/
 ├── assets/js/broadway.js       Renderer + one-time TikTok embed loader
 └── assets/img/
     ├── broadway-logo.webp/.png Client logo, ring frame removed to match reference
-    └── broadway-logo-circle.png Client logo as supplied (used for og:image)
+    ├── broadway-logo-circle.png Client logo as supplied (used for og:image)
+    └── products/                4 product photos (supplied by client)
 ```
 
 ## Project investigation result
@@ -33,8 +34,8 @@ Nothing below was invented. Each item renders as a visible but non-clickable
 |---|---|---|
 | Etsy store URL | `links.etsyStore` | ✅ supplied (also used for "View more on Etsy" and as each product's fallback link) |
 | Livestream shopping URL | `links.livestream` | ⛔ missing |
-| 4 product photos | `products[i].image` | ⛔ missing — gold "Photo coming soon" frame shown |
-| 4 Etsy listing URLs | `products[i].url` | ⛔ missing |
+| 4 product photos | `products[i].image` | ✅ supplied — `assets/img/products/` |
+| 4 Etsy listing URLs | `products[i].url` | ⛔ missing — falls back to the Etsy store link |
 | Instagram URL | `social[0].url` | ⛔ missing |
 | Facebook URL | `social[2].url` | ⛔ missing |
 | Whatnot URL | `social[3].url` | ⛔ missing |

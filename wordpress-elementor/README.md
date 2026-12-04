@@ -34,13 +34,13 @@ controls — Elementor pulls them from Google Fonts automatically.
 | Item | Where to add it |
 |---|---|
 | Livestream shopping URL | CTA "Shop Our Livestreams" icon-box link |
-| 4 product photos | Each Image Box widget → Content → Image |
 | 4 Etsy listing URLs | Each product's "Shop on Etsy" button link (currently falls back to the Etsy store link) |
 | Instagram / Facebook / Whatnot / Poshmark URLs | Corresponding Icon Box link in Follow Us |
 
-Already filled in (real, client-supplied): logo (pulled from the GitHub repo),
-Etsy store URL (CTA, "View more on Etsy", and all 4 product "Shop on Etsy"
-buttons), TikTok profile link + official creator embed.
+Already filled in (real, client-supplied): logo + all 4 product photos
+(pulled from the GitHub repo), Etsy store URL (CTA, "View more on Etsy", and
+all 4 product "Shop on Etsy" buttons), TikTok profile link + official creator
+embed.
 
 ## Notes / known approximations
 

@@ -17,11 +17,10 @@ own.
 
 ## Images → Base64
 
-The only raster image on the page is the brand logo. It's embedded directly
-as a `data:` URI in `01-logo.html` (WebP + PNG fallback via `<picture>`) —
-no image file, no media-library upload, no external request needed. Product
-photos are still missing from the client (see below), so those sections use
-the same gold placeholder frame as the original build.
+Every raster image on the page — the brand logo and the 4 product photos —
+is embedded directly as a `data:` URI (WebP + PNG fallback via `<picture>`
+for the logo in `01-logo.html`; PNG `<img>` per card in `03-shop-latest.html`)
+— no image files, no media-library upload, no external request needed.
 
 ## ⛔ Still needs client info
 
@@ -31,11 +30,12 @@ comment directly above the relevant markup in its file:
 | Item | File |
 |---|---|
 | Livestream URL | `02-ctas.html` |
-| 4 product photos + Etsy listing URLs | `03-shop-latest.html` (links currently fall back to the Etsy store) |
+| 4 Etsy listing URLs | `03-shop-latest.html` (links currently fall back to the Etsy store) |
 | Instagram / Facebook / Whatnot / Poshmark URLs | `05-follow-us.html` |
 
-Already real/working: logo, Etsy store URL (`02-ctas.html`, `03-shop-latest.html`),
-TikTok profile link + official creator embed (`04-tiktok.html`).
+Already real/working: logo, product photos, Etsy store URL (`02-ctas.html`,
+`03-shop-latest.html`), TikTok profile link + official creator embed
+(`04-tiktok.html`).
 
 ## Notes
 

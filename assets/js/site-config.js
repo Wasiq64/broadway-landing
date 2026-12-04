@@ -17,7 +17,8 @@
  *  ✅ TikTok profile URL + creator embed (supplied by client)
  *  ✅ Logo (supplied by client)
  *  ✅ Etsy store URL (supplied by client)
- *  ⛔ Livestream URL, product URLs/images,
+ *  ✅ 4 product photos (supplied by client)
+ *  ⛔ Livestream URL, Etsy listing URLs per product,
  *     Instagram, Facebook, Whatnot, Poshmark URLs — MISSING
  */
 window.BFJ_CONFIG = {
@@ -58,25 +59,25 @@ window.BFJ_CONFIG = {
     {
       name: "14K Yellow Gold Diamond Heart Pendant",
       price: "$495.00",
-      image: null, // ⛔ MISSING — e.g. "assets/img/products/heart-pendant.webp"
+      image: "assets/img/products/heart-pendant.png", // ✅ supplied by client
       url: null    // ⛔ MISSING — Etsy listing URL (falls back to Etsy store)
     },
     {
       name: "14K Two-Tone Gold Emerald & Diamond Ring",
       price: "$895.00",
-      image: null,
+      image: "assets/img/products/emerald-diamond-ring.png", // ✅ supplied by client
       url: null
     },
     {
       name: "14K Yellow Gold Rope Bracelet",
       price: "$1,250.00",
-      image: null,
+      image: "assets/img/products/rope-bracelet.png", // ✅ supplied by client
       url: null
     },
     {
       name: "14K Two-Tone Gold Guadalupe Pendant",
       price: "$299.00",
-      image: null,
+      image: "assets/img/products/guadalupe-pendant.png", // ✅ supplied by client
       url: null
     }
   ],
